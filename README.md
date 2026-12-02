@@ -4,6 +4,12 @@ A local Agent Skill that extracts supplier invoices from PDFs and images, valida
 
 An Agent Skill is a folder of instructions and supporting files that an AI agent can load for a specific task. Here, [SKILL.md](SKILL.md) teaches the agent how to run local invoice tools, review their output with the user, and request approval for one specific Odoo draft. The bundled Python CLI can also be used directly.
 
+## Video Demonstration
+
+See how Codex takes a supplier invoice PDF through extraction, validation, and user approval to an unposted vendor bill in Odoo 18 Community.
+
+[![Watch the video demonstration on YouTube](https://i.ytimg.com/vi/JCp9z--JDrM/hqdefault.jpg)](https://youtu.be/JCp9z--JDrM)
+
 ## How it works
 
 | Step | What happens |
