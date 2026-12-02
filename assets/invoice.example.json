@@ -1,0 +1,24 @@
+{
+  "vendor_name": "Example Supplier SL",
+  "vendor_vat": "ESB12345674",
+  "invoice_number": "DEMO-2026-001",
+  "invoice_date": "2026-01-15",
+  "currency": "EUR",
+  "base_amount": 150,
+  "tax_amount": 26,
+  "total_amount": 176,
+  "lines": [
+    {
+      "description": "Synthetic standard service",
+      "quantity": 2,
+      "unit_price": 50,
+      "tax_rate": 21
+    },
+    {
+      "description": "Synthetic reduced service",
+      "quantity": 1,
+      "unit_price": 50,
+      "tax_rate": 10
+    }
+  ]
+}

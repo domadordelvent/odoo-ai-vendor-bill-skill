@@ -1,0 +1,21 @@
+[ocr]
+language = "spa+eng"
+
+[ollama]
+url = "http://127.0.0.1:11434"
+model = "llama3.2"
+
+[odoo]
+url = "https://odoo.example.invalid"
+database = "example"
+user = "billing@example.invalid"
+
+[accounting]
+company_id = 1
+journal_id = 7
+expense_account_id = 42
+
+[accounting.purchase_taxes]
+"21" = 8
+"10" = 9
+"0" = 0  # Explicitly configure 0 for no Odoo tax, or a zero-rated tax ID.

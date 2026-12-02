@@ -1,0 +1,17 @@
+SYNTHETIC TEST INVOICE - NOT PAYABLE
+
+Example Supplier SL
+VAT: ESB12345674
+Invoice: DEMO-2026-001
+Date: 2026-01-15
+Currency: EUR
+
+Description                       Qty     Unit (net)    VAT
+Synthetic standard service          2          50.00    21%
+Synthetic reduced service           1          50.00    10%
+
+Untaxed base: EUR 150.00
+VAT 21% on EUR 100.00: EUR 21.00
+VAT 10% on EUR 50.00: EUR 5.00
+Total VAT: EUR 26.00
+Invoice total: EUR 176.00

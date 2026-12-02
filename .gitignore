@@ -1,0 +1,34 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local configuration and credentials
+.env
+.env.*
+*.env
+*.toml
+!assets/config.example.toml
+*.pem
+*.key
+
+# Local documents, extraction output and logs
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.PDF
+*.JPG
+*.JPEG
+*.PNG
+*.json
+!assets/invoice.example.json
+!assets/invoice.schema.json
+*.log
+
+# Release archives are attached to GitHub Releases
+dist/
+*.zip
