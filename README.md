@@ -10,6 +10,20 @@ See how Codex takes a supplier invoice PDF through extraction, validation, and u
 
 [![Watch the video demonstration on YouTube](https://i.ytimg.com/vi/JCp9z--JDrM/hqdefault.jpg)](https://youtu.be/JCp9z--JDrM)
 
+### Workflow in screenshots
+
+**1. Synthetic supplier invoice**
+
+![Sample supplier invoice PDF showing two VAT rates and a total of EUR 242.88](screenshots/00-factura-inicial.png)
+
+**2. Codex preview and approval**
+
+![Codex skill output showing the invoice lines, validated amounts, VAT rates, and the approval request](screenshots/01-ai-agent-workflow.png)
+
+**3. Draft vendor bill in Odoo 18 Community**
+
+![Odoo draft vendor bill showing the supplier, invoice lines, VAT breakdown, and total](screenshots/02-odoo-integration.png)
+
 ## How it works
 
 | Step | What happens |
